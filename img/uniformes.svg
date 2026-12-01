@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ede6da"/>
+      <stop offset="100%" stop-color="#dfd5c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#table)"/>
+  <!-- Folded Polo Stack -->
+  <rect x="85" y="140" width="290" height="310" rx="18" fill="#14532d" stroke="#121212" stroke-width="4"/>
+  <rect x="110" y="160" width="290" height="310" rx="18" fill="#1e3a8a" stroke="#121212" stroke-width="4"/>
+  <rect x="135" y="180" width="290" height="310" rx="18" fill="#18181b" stroke="#121212" stroke-width="4"/>
+  <!-- Collar & chest embroidery badge -->
+  <path d="M235 180 L280 232 L325 180" fill="none" stroke="#f6f2ea" stroke-width="4"/>
+  <line x1="280" y1="230" x2="280" y2="275" stroke="#f6f2ea" stroke-width="3"/>
+  <rect x="335" y="255" width="44" height="22" rx="4" fill="#c6922c"/>
+  <line x1="342" y1="266" x2="372" y2="266" stroke="#121212" stroke-width="3"/>
+  <!-- Structured Cap -->
+  <g transform="translate(465, 165)">
+    <path d="M40 165 C40 70 95 42 150 42 C205 42 260 70 260 165 Z" fill="#d93829" stroke="#121212" stroke-width="5"/>
+    <path d="M22 165 Q150 135 288 175 Q275 202 215 198 Q125 188 22 178 Z" fill="#121212"/>
+    <circle cx="150" cy="40" r="8" fill="#121212"/>
+    <rect x="114" y="102" width="72" height="32" rx="6" fill="none" stroke="#f6f2ea" stroke-width="3.5" stroke-dasharray="6 4"/>
+    <circle cx="150" cy="118" r="8" fill="#fcd34d"/>
+  </g>
+  <!-- Thread spools -->
+  <g transform="translate(500, 395)">
+    <rect x="0" y="10" width="44" height="68" rx="6" fill="#c6922c" stroke="#121212" stroke-width="3"/>
+    <rect x="-5" y="4" width="54" height="10" rx="3" fill="#121212"/>
+    <rect x="-5" y="74" width="54" height="10" rx="3" fill="#121212"/>
+    <rect x="70" y="10" width="44" height="68" rx="6" fill="#d93829" stroke="#121212" stroke-width="3"/>
+    <rect x="65" y="4" width="54" height="10" rx="3" fill="#121212"/>
+    <rect x="65" y="74" width="54" height="10" rx="3" fill="#121212"/>
+    <rect x="140" y="10" width="44" height="68" rx="6" fill="#1e3a8a" stroke="#121212" stroke-width="3"/>
+    <rect x="135" y="4" width="54" height="10" rx="3" fill="#121212"/>
+    <rect x="135" y="74" width="54" height="10" rx="3" fill="#121212"/>
+  </g>
+</svg>

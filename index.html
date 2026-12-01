@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUCY | Serigrafía y Bordados — Bajos de Haina, RD</title>
+  <meta name="description" content="Serigrafía y bordados personalizados para empresas, equipos y eventos en Bajos de Haina, República Dominicana. Camisetas, abrigos, vasos y mochilas personalizadas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-word">LUCY<span class="brand-slash" aria-hidden="true"></span></span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-sub">Serigrafía y bordados</span>
+      </a>
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
+        <a href="#probador">Probador 3D</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#trabajos">Trabajos</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a id="nav-wa" class="btn-nav" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO (COBALT BLUE) -->
+    <section class="hero">
+      <svg class="reg-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="7" fill="none" stroke="#d9a426" stroke-width="1.5"/>
+        <line x1="16" y1="2" x2="16" y2="30" stroke="#d9a426" stroke-width="1.5"/>
+        <line x1="2" y1="16" x2="30" y2="16" stroke="#d9a426" stroke-width="1.5"/>
+      </svg>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 class="disp">TU IDEA,<br>PUESTA EN TELA.</h1>
+          <p>Serigrafía y bordados personalizados para empresas, equipos y eventos.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn-cream" id="open-quote-hero">Solicitar cotización</button>
+            <a href="#trabajos" class="link-under">Ver trabajos</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="img/hero-shirt.jpg" alt="Camiseta estampada en serigrafía sobre bastidor de madera">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LO QUE HACEMOS -->
+    <section class="what-sec" id="servicios">
+      <div class="wrap what-grid scroll-reveal">
+        <h2 class="disp what-title">LO QUE<br>HACEMOS</h2>
+        <div class="what-cols">
+          <div class="what-col">
+            <h3>Serigrafía textil</h3>
+            <p>Estampamos tu diseño con tinta sobre prendas.</p>
+          </div>
+          <div class="what-col">
+            <h3>Bordados personalizados</h3>
+            <p>Bordamos tu logo con hilo para darle relieve y textura.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ¿QUÉ QUIERES PERSONALIZAR? -->
+    <section class="products-sec" id="productos">
+      <div class="wrap scroll-reveal">
+        <h2 class="disp products-title">¿QUÉ QUIERES PERSONALIZAR?</h2>
+
+        <div class="carousel-wrap">
+          <button type="button" class="car-btn car-prev" id="car-prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="car-track" id="car-track"></div>
+          <button type="button" class="car-btn car-next" id="car-next" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <button type="button" class="consult-link" id="open-quote-options">Consultar opciones</button>
+      </div>
+    </section>
+
+    <!-- 3B. PROBADOR 3D INTERACTIVO (EN PALETA LUCY) -->
+    <section class="studio-sec" id="probador">
+      <div class="wrap">
+        <div class="sec-top scroll-reveal">
+          <h2 class="disp">PRUEBA TU DISEÑO EN VIVO</h2>
+          <p>Elige prenda, color de tela, técnica y escribe tu marca (o sube tu logo) antes de cotizar.</p>
+        </div>
+
+        <div class="studio-grid">
+          <div class="studio-stage" id="lab-stage">
+            <span class="studio-tag" id="studio-tag">T-SHIRT · SERIGRAFÍA</span>
+            <div class="garment-rig" id="garment-rig">
+              <svg id="garment-svg" class="garment-svg" viewBox="0 0 220 220" aria-label="Vista previa de prenda"></svg>
+              <div id="print-overlay" class="print-overlay">
+                <img id="preview-logo" style="display:none;" alt="Tu logo">
+                <div id="preview-text" class="print-text">TU MARCA</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-controls">
+            <div class="ctrl-row">
+              <div class="seg" id="garment-btns">
+                <button type="button" class="seg-btn active" data-g="tshirt">Camiseta</button>
+                <button type="button" class="seg-btn" data-g="polo">Poloshirt</button>
+                <button type="button" class="seg-btn" data-g="cap">Gorra</button>
+              </div>
+              <div class="seg" id="tech-btns">
+                <button type="button" class="seg-btn active" data-t="Serigrafía">Serigrafía</button>
+                <button type="button" class="seg-btn" data-t="Bordado">Bordado</button>
+              </div>
+            </div>
+
+            <div class="ctrl-row">
+              <div class="seg" id="pos-btns">
+                <button type="button" class="seg-btn active" data-p="center">Centro</button>
+                <button type="button" class="seg-btn" data-p="chest">Pecho izq.</button>
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span class="ctrl-lbl">Tamaño</span>
+                <input type="range" id="size-slider" min="70" max="125" value="100" style="accent-color:var(--red); width:110px;" aria-label="Tamaño">
+              </div>
+            </div>
+
+            <div class="ctrl-row">
+              <span class="ctrl-lbl">Color de tela</span>
+              <div class="swatches" id="swatches">
+                <button type="button" class="swatch active" data-color="#0a248f" data-name="Azul Cobalto" style="background:#0a248f;" aria-label="Azul Cobalto"></button>
+                <button type="button" class="swatch" data-color="#faf5ea" data-name="Crema / Blanco" style="background:#faf5ea;" aria-label="Crema"></button>
+                <button type="button" class="swatch" data-color="#111111" data-name="Negro" style="background:#111111;" aria-label="Negro"></button>
+                <button type="button" class="swatch" data-color="#c91f24" data-name="Rojo" style="background:#c91f24;" aria-label="Rojo"></button>
+                <button type="button" class="swatch" data-color="#14532d" data-name="Verde" style="background:#14532d;" aria-label="Verde"></button>
+                <button type="button" class="swatch" data-color="#64748b" data-name="Gris" style="background:#64748b;" aria-label="Gris"></button>
+              </div>
+            </div>
+
+            <div class="ctrl-row">
+              <span class="ctrl-lbl">Tinta / Hilo</span>
+              <div class="swatches" id="ink-swatches">
+                <button type="button" class="swatch active" data-ink="#faf5ea" data-inkname="Blanco / Crema" style="background:#faf5ea;" aria-label="Blanco"></button>
+                <button type="button" class="swatch" data-ink="#d9a426" data-inkname="Dorado" style="background:#d9a426;" aria-label="Dorado"></button>
+                <button type="button" class="swatch" data-ink="#c91f24" data-inkname="Rojo" style="background:#c91f24;" aria-label="Rojo"></button>
+                <button type="button" class="swatch" data-ink="#0a248f" data-inkname="Azul" style="background:#0a248f;" aria-label="Azul"></button>
+                <button type="button" class="swatch" data-ink="#111111" data-inkname="Negro" style="background:#111111;" aria-label="Negro"></button>
+              </div>
+            </div>
+
+            <div class="studio-in-row">
+              <input type="text" id="brand-input" class="studio-in" value="TU MARCA" maxlength="22" placeholder="Nombre de tu marca...">
+              <label class="up-btn"><i class="fa-solid fa-upload"></i> Logo<input type="file" id="logo-upload" accept="image/*" hidden></label>
+            </div>
+
+            <button type="button" id="quote-preview-btn" class="btn-wa-full"><i class="fa-brands fa-whatsapp"></i> Cotizar este diseño por WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DE LA MALLA A LA TELA (CRIMSON BAND) -->
+    <section class="process-band" id="proceso">
+      <div class="process-inner">
+        <div class="process-copy scroll-reveal">
+          <h2 class="disp">DE LA MALLA<br>A LA TELA.</h2>
+          <p class="sub">Así pasa tu diseño del boceto a la prenda.</p>
+          <div class="step-pills" id="step-pills"></div>
+          <div class="step-detail" id="step-detail"></div>
+        </div>
+        <div class="process-visual">
+          <img src="img/process-malla.jpg" alt="Proceso de serigrafía aplicando tinta roja sobre la malla">
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MUESTRAS DE TRABAJO -->
+    <section class="works-sec" id="trabajos">
+      <div class="wrap works-grid scroll-reveal">
+        <h2 class="disp works-title">MUESTRAS<br>DE TRABAJO</h2>
+        <div class="works-photos" id="works-photos"></div>
+      </div>
+    </section>
+
+    <!-- 5B. SELECTOR DE CANTIDAD / VOLUMEN -->
+    <section class="vol-sec" id="volumen">
+      <div class="wrap">
+        <div class="sec-top scroll-reveal">
+          <h2 class="disp">PEDIDOS POR CANTIDAD</h2>
+          <p>Desde muestras pequeñas hasta dotaciones completas para empresas y eventos.</p>
+        </div>
+        <div class="vol-bar scroll-reveal">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="font-size:0.9rem;">Cantidad estimada:</strong>
+              <strong id="vol-qty-badge" style="font-size:1.25rem; color:var(--gold);">50 unidades</strong>
+            </div>
+            <input type="range" id="vol-slider" class="vol-slider" min="1" max="200" value="50" aria-label="Cantidad de prendas">
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;">
+            <div>
+              <div id="vol-tier-name" style="font-size:0.8rem; opacity:0.85;">Rango: 50 – 99 unidades</div>
+              <strong id="vol-savings" style="font-size:1.2rem;">Tarifa por volumen</strong>
+            </div>
+            <button type="button" id="apply-vol-btn" class="btn-cream" style="padding:10px 18px; font-size:0.86rem;">Pasar a tallas ↓</button>
+          </div>
+        </div>
+        <div class="vol-tiers scroll-reveal" id="tiers">
+          <div class="v-tier" data-min="1" data-max="11" data-val="6"><span>Detalle</span><h3>1 – 11 uds</h3><p>Muestras, regalos o equipos pequeños.</p></div>
+          <div class="v-tier" data-min="12" data-max="49" data-val="25"><span>Equipos / PyME</span><h3>12 – 49 uds</h3><p>Uniformes de negocio y eventos.</p></div>
+          <div class="v-tier active-tier" data-min="50" data-max="99" data-val="50"><span>Volumen</span><h3>50 – 99 uds</h3><p>Empresas, colegios y ligas.</p></div>
+          <div class="v-tier" data-min="100" data-max="999" data-val="120"><span>Mayorista</span><h3>100+ uds</h3><p>Dotaciones corporativas y campañas.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5C. COTIZADOR COMPLETO + MAPA BAJOS DE HAINA -->
+    <section class="quote-sec" id="cotizar">
+      <div class="wrap">
+        <div class="sec-top scroll-reveal">
+          <h2 class="disp">ARMA TU PEDIDO</h2>
+          <p>Indica tus tallas y fecha estimada; se abre WhatsApp directo con el resumen listo.</p>
+        </div>
+        <div class="quote-grid">
+          <div class="q-panel">
+            <form id="page-form" class="form" novalidate>
+              <div class="field">
+                <label for="p-nombre">Tu nombre o empresa</label>
+                <input id="p-nombre" name="nombre" required minlength="2" autocomplete="name" placeholder="Ej. Carlos Méndez / Empresa...">
+                <div class="error-msg">⚠ Escribe tu nombre o empresa para poder responderte.</div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="p-producto">Producto</label>
+                  <select id="p-producto" name="producto">
+                    <option value="Camisetas">Camisetas</option>
+                    <option value="Vasos personalizados">Vasos personalizados</option>
+                    <option value="Abrigos personalizados">Abrigos personalizados</option>
+                    <option value="Mochilas personalizadas">Mochilas personalizadas</option>
+                    <option value="Uniformes y Poloshirts">Uniformes y Poloshirts</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="p-fecha">Fecha deseada (opcional)</label>
+                  <input id="p-fecha" name="fecha" type="date">
+                </div>
+              </div>
+              <div class="field">
+                <label>Tallas aproximadas</label>
+                <div class="size-grid">
+                  <div class="size-box"><span>S</span><input type="number" id="ptS" name="tS" min="0" value="5" aria-label="Talla S"></div>
+                  <div class="size-box"><span>M</span><input type="number" id="ptM" name="tM" min="0" value="15" aria-label="Talla M"></div>
+                  <div class="size-box"><span>L</span><input type="number" id="ptL" name="tL" min="0" value="20" aria-label="Talla L"></div>
+                  <div class="size-box"><span>XL</span><input type="number" id="ptXL" name="tXL" min="0" value="10" aria-label="Talla XL"></div>
+                  <div class="size-box"><span>XXL</span><input type="number" id="ptXXL" name="tXXL" min="0" value="0" aria-label="Talla XXL"></div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="p-detalle">Detalles (color, técnica, si tienes logo)</label>
+                <textarea id="p-detalle" name="detalle" rows="2" placeholder="Cuéntanos brevemente tu idea..."></textarea>
+              </div>
+              <button type="submit" class="btn-wa-full"><i class="fa-brands fa-whatsapp"></i> Enviar Cotización por WhatsApp</button>
+            </form>
+          </div>
+          <div class="q-panel">
+            <h3 style="color:var(--cobalt); margin-bottom:14px;">Ubicación y Horario</h3>
+            <ul class="info-list">
+              <li><i class="fa-brands fa-whatsapp"></i><div><strong>Teléfono / WhatsApp</strong><a id="info-tel" style="color:var(--red); font-weight:800; text-decoration:none;"></a></div></li>
+              <li><i class="fa-solid fa-location-dot"></i><div><strong>Dirección</strong><span>CXFF+9M6, Bajos de Haina, RD</span></div></li>
+              <li><i class="fa-regular fa-clock"></i><div><strong>Horario</strong><span id="info-hours"></span></div></li>
+            </ul>
+            <div class="map-box">
+              <iframe id="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa Serigrafía y Bordados Lucy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CLOSING CTA BAND -->
+    <section class="cta-band" id="contacto">
+      <h2>Hablemos de tu proyecto</h2>
+      <a id="cta-wa" class="btn-cream" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      <div class="cta-meta">
+        <span><i class="fa-solid fa-phone"></i> <span id="foot-phone"></span></span>
+        <span><i class="fa-regular fa-clock"></i> <span id="foot-hours"></span></span>
+        <a id="foot-map" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Bajos de Haina, RD ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <a class="wa-float" id="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <!-- MODAL COTIZADOR RÁPIDO -->
+  <dialog id="quote-dialog" class="cc-dialog" closedby="any" aria-labelledby="q-title">
+    <div class="dlg-head">
+      <strong id="q-title">Solicitar cotización</strong>
+      <form method="dialog"><button type="submit" class="dlg-close" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button></form>
+    </div>
+    <div class="dlg-body">
+      <form id="quote-form" class="form" novalidate>
+        <div class="field">
+          <label for="q-nombre">Tu nombre o empresa</label>
+          <input id="q-nombre" name="nombre" required minlength="2" autocomplete="name" placeholder="Ej. Carlos Méndez / Empresa...">
+          <div class="error-msg">⚠ Escribe tu nombre o empresa para poder responderte.</div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="q-producto">¿Qué quieres personalizar?</label>
+            <select id="q-producto" name="producto">
+              <option value="Camisetas">Camisetas</option>
+              <option value="Vasos personalizados">Vasos personalizados</option>
+              <option value="Abrigos personalizados">Abrigos personalizados</option>
+              <option value="Mochilas personalizadas">Mochilas personalizadas</option>
+              <option value="Uniformes y Poloshirts">Uniformes y Poloshirts</option>
+              <option value="Otro producto">Otro producto</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="q-tecnica">Técnica</label>
+            <select id="q-tecnica" name="tecnica">
+              <option value="Serigrafía textil">Serigrafía textil</option>
+              <option value="Bordado personalizado">Bordado personalizado</option>
+              <option value="Necesito recomendación">Necesito recomendación</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>Tallas aproximadas (si aplica)</label>
+          <div class="size-grid">
+            <div class="size-box"><span>S</span><input type="number" name="tS" min="0" value="0" aria-label="Talla S"></div>
+            <div class="size-box"><span>M</span><input type="number" name="tM" min="0" value="10" aria-label="Talla M"></div>
+            <div class="size-box"><span>L</span><input type="number" name="tL" min="0" value="10" aria-label="Talla L"></div>
+            <div class="size-box"><span>XL</span><input type="number" name="tXL" min="0" value="5" aria-label="Talla XL"></div>
+            <div class="size-box"><span>XXL</span><input type="number" name="tXXL" min="0" value="0" aria-label="Talla XXL"></div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="q-detalle">Detalles (color, fecha, si tienes logo)</label>
+          <textarea id="q-detalle" name="detalle" rows="2" placeholder="Cuéntanos brevemente tu idea..."></textarea>
+        </div>
+        <button type="submit" class="btn-wa-full"><i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- MODAL LIGHTBOX MUESTRAS -->
+  <dialog id="lb-dialog" class="cc-dialog wide" closedby="any" aria-labelledby="lb-title">
+    <div class="dlg-head">
+      <div>
+        <strong id="lb-title"></strong>
+        <div id="lb-tag" style="font-size:0.78rem; opacity:0.85;"></div>
+      </div>
+      <form method="dialog"><button type="submit" class="dlg-close" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button></form>
+    </div>
+    <div class="dlg-body" style="padding:0;">
+      <img id="lb-img" alt="">
+    </div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
